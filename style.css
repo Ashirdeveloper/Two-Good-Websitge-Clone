@@ -1,0 +1,253 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gilroy';
+}
+
+*::selection {
+    color: #fff;
+    background-color: #000;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    background-color: #F7F7F7;
+}
+
+body {
+    background-color: #F7F7F7;
+}
+#main{
+    z-index: 0;
+}
+.nav{
+width: 100%;
+    background-color: transparent;
+    font-family: 'Gill Sans', sans-serif;
+    height: 17vh;
+    padding:1vw 2vw;
+    display: flex;
+    justify-content: space-between;
+    z-index: 9;
+}
+.nav2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5vw;
+}
+.nav2 a{
+    text-decoration: none;
+    font-family: 'Gill Sans',  sans-serif;
+    font-size: 1vw;
+    color: black;
+    z-index: 9;
+}
+svg{
+    z-index: 9;
+}
+i{
+    z-index: 9;
+}
+#page1 {
+    min-height: 100vh;
+    /* background-color: aqua; */
+    position: relative;
+    width: 100%;
+    padding: 0 1vw;
+    padding-top: 20vh;
+    z-index: 0;
+}
+
+#page1 h1 {
+    font-size: 15.8vw;
+    text-transform: uppercase;
+    font-family: futura;
+    line-height: 14vw;
+    letter-spacing: -8px;
+    z-index: -1;
+}
+
+#video-container {
+    height: 100vh;
+    width: 100%;
+    margin-top: 1vw;
+    position: relative;
+}
+
+#video-container video {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+#video-container #play {
+    padding: 3vw 2.2vw;
+    background-color: black;
+    color: #fff;
+    font-size: 1.3vw;
+    position: fixed;
+    text-transform: uppercase;
+    font-family: futura;
+    border-radius: 50%;
+    scale: 0;
+    opacity: 0;
+}
+#page2{
+    padding-top:3vw;
+    padding-bottom:3vw;
+    width: 100%;
+    height: 100vh;
+    position:relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+#elem{
+  width: 30%;
+  height: 95vh;
+  border-radius: 20px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#elem img{
+    box-shadow: 4px 4px 4px 4px rgb(82, 77, 77);
+    border-radius: 20px;
+    width: 100%;
+    height: 100%;
+    object-position: center;
+   object-fit: cover;
+   background-repeat: none;
+}
+hr{
+    margin-top: 2vw;
+    margin-bottom: .5vw;
+}
+.box{
+    height: 10vh;
+    width:70%;
+    background-color: rgba(236, 252, 179, 0.863);
+    position:absolute;
+    /* top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%); */
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    padding-top:1.2vw ;
+    padding-left: 1vw;
+    padding-bottom: 1vw;
+    color:grey;
+}
+.box:hover{
+    /* height: 25vh; */
+    padding-bottom: 20vw;
+    transition: 1s;
+    background-color: rgba(248, 240, 242, 0.89);
+}
+#page3 {
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.child {
+    height: 54vh;
+    width: 38vw;
+    /* background-color: red; */
+    /* border: 2px solid #000; */
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.child img {
+    height: 100%;
+}
+#cursor{
+    height: 10vw;
+    width: 10vw;
+    border-radius: 50%;
+    background-color: rgb(221, 250, 126);
+    position: fixed;
+    transform: translate(-50%,-50%) scale(0);
+    opacity:0
+}
+@media (max-width:600px){
+    #page1 h1 {
+        font-size: 16vw;
+        line-height: 14vw;
+        letter-spacing: -3px;
+    }
+    #page1{
+        min-height: 70vh;
+    }
+    #video-container {
+        height: 25vh;
+        margin-top: 3vw;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    #video-container #play {
+        padding: 10.3vw 8.5vw;
+        scale: 1;
+        opacity: 100;
+        font-size: 5vw;
+        position: absolute;
+    }
+    #page2{
+        min-height:100vh;
+        padding-top:3vw;
+        padding-bottom:3vw;
+        flex-direction: column;
+        gap:2vw
+    }
+    #elem{
+      width: 90%;
+      height: 95vh;
+      border-radius: 20px;
+    }
+    #elem img{
+        border-radius: 20px;
+        width: 100%;
+        height: 100%;
+        object-position: center;
+       object-fit: cover;
+       background-repeat: none;
+    }
+    #page3 {
+        min-height: 120vh;
+        width: 100%;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        flex-wrap: wrap;
+    }
+    .child{
+         min-height:90vh;
+         width: 100%;
+         position: relative;
+         display: flex;
+         align-items: center;
+         justify-content: center;
+         flex-wrap: wrap;
+     }
+     .child img{
+        height: 90vh;
+        width: 90vw;
+        object-fit: cover;
+        position: absolute;
+    }
+
+}
